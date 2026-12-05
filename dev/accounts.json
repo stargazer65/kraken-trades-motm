@@ -1,0 +1,22 @@
+{
+  "accounts": {
+    "main": {
+      "description": "Primary Kraken account",
+      "1password": {
+        "vault": "Crypto",
+        "item": "Kraken_Query_Orders",
+        "key_field": "API Key",
+        "secret_field": "Private Key"
+      }
+    },
+    "second": {
+      "description": "Second Kraken account (optional)",
+      "1password": {
+        "vault": "Crypto",
+        "item": "Kraken second",
+        "key_field": "api_key",
+        "secret_field": "private_key"
+      }
+    }
+  }
+}
